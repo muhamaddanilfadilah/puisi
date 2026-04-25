@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cerita Kita</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      max-width: 600px;
+      opacity: 0.85;
+      text-align: left;
+      white-space: pre-line;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      margin-top: 20px;
+      max-width: 600px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: #38bdf8;
+      color: #0f172a;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <section>
+    <h2>Awal yang Tidak Direncanakan</h2>
+    <p>
+      kita mulai tanpa maksud apa-apa
+      hanya percakapan kecil
+      yang tidak penting bagi siapa pun
+
+      tawa yang muncul tanpa alasan
+      dan waktu yang berjalan begitu saja
+      tanpa terasa perlu dihitung
+
+      tidak ada yang berubah secara jelas
+      tapi ada yang diam-diam berbeda
+      hadir perlahan
+      tanpa pernah diminta
+    </p>
+  </section>
+
+  <section>
+    <h2>Cerita</h2>
+    <div class="card">
+      <p>
+        kita masih menyebutnya sederhana
+        hanya teman
+        tanpa nama lain
+
+        tapi ada yang berubah di cara kita bicara
+        di jeda yang terasa lebih lama
+        di perhatian kecil yang tidak pernah diminta
+
+        seolah-olah
+        ada sesuatu yang tumbuh pelan-pelan
+        tanpa suara
+
+        dan entah kenapa
+        gue mulai mempertanyakan
+        ini benar-benar biasa
+        atau kita cuma pura-pura biasa
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Harapan</h2>
+    <div class="card">
+      <p id="text">terserah dirimu
+ingin menyebut kita apa.
+      </p>
+      <button onclick="changeText()">Lanjut</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>gak dibuat berlebihan, cuma jujur</p>
+  </footer>
+
+  <script>
+const texts = [
+    `tidak ada tempat yang jauh
+    jika kita pergi bersama.`,
+  `namun ingatlah
+satu kalimat ini.`
+
+];
+
+let index = 0;
+
+function changeText() {
+  index++;
+  if (index >= texts.length) index = 0;
+  document.getElementById("text").innerText = texts[index];
+}
+  </script>
+
+</body>
+</html>
